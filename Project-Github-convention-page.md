@@ -1,5 +1,3 @@
-# Project Github convention page
-
 This page provides guidance on how to effectively create a PR, issue, branch, commit, project, and wiki. Additionally, it serves as a useful template for developing your own wiki documentation.
 
 Ref: [Markdown wiki template](https://github.com/vsudakov/markdown-wiki-template/blob/main/.markdown-wiki-template/markdown-wiki-template.md#prerequisites)
