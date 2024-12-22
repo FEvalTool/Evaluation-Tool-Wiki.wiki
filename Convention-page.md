@@ -1,4 +1,4 @@
-# Project name convention page
+# Project Github convention page
 
 This page provides guidance on how to effectively create a PR, issue, branch, commit, project, and wiki. Additionally, it serves as a useful template for developing your own wiki documentation.
 
